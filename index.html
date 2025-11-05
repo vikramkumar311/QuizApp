@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App Power-Ups</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="quiz-container" class="container">
+            <header class="quiz-header">
+                <h1>Quiz App Power-Ups</h1>
+                <div class="quiz-info">
+                    <span id="question-counter">Question 1 of 5</span>
+                    <span id="timer" class="timer">10s</span>
+                </div>
+            </header>
+            
+            <div id="question-section" class="question-section">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="answers-container" class="answers-container">
+                    <!-- Answer buttons will be generated here -->
+                </div>
+            </div>
+            
+            <div id="result-section" class="result-section hidden">
+                <h2>Quiz Complete!</h2>
+                <div class="score-display">
+                    <div id="final-score" class="final-score">0 / 5</div>
+                    <div id="high-score-badge" class="high-score-badge hidden">🎉 New High Score!</div>
+                    <div id="best-score" class="best-score">Best: 0 / 5</div>
+                </div>
+                <button id="try-again-btn" class="try-again-btn">Try Again (R)</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="keyboard-hints">
+        <p>Use keys 1-5 to select answers • Press R to restart</p>
+    </div>
+
+    <script type="module" src="src/index.js"></script>
+</body>
+</html>
+`̀

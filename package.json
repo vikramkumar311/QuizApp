@@ -1,0 +1,25 @@
+{
+  "name": "quiz-app-power-ups",
+  "version": "1.0.0",
+  "description": "An enhanced quiz application with random question ordering, per-question timers, high score persistence, and keyboard controls",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "quiz",
+    "javascript",
+    "es6",
+    "vanilla-js",
+    "web-app"
+  ],
+  "author": "Quiz App Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
